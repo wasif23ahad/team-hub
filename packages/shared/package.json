@@ -1,0 +1,11 @@
+{
+  "name": "@team-hub/shared",
+  "version": "0.0.1",
+  "private": true,
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./permissions": "./src/permissions.js",
+    "./constants": "./src/constants.js"
+  }
+}
